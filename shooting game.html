@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Shooting Game</title>
+    </head>
+    <body>
+
+        <h2>shooting game</h2>
+
+        <div onclick="hit()" id="target"
+        style="width: 90px;height: 90px;
+        background: black;position: absolute;"></div>
+
+        <p id="score">score:0</p>
+
+        <script>
+            var s =0;
+
+            function random(){
+                document.getElementById("target").style.left=Math.random()*300+"px";
+                document.getElementById("target").style.top=Math.random()*300+"px";
+            }
+            
+            function hit(){
+                s++;
+                document.getElementById("score").innerHTML="score:"+s;
+                random();
+            }
+
+            random();
+        </script>
+
+    </body>
+</html>
